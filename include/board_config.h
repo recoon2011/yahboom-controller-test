@@ -31,7 +31,7 @@
 // 2+2 keeps each group balanced and synchronises each lateral pair.
 #define BOARD_MOTOR_M1_GROUP    0
 #define BOARD_MOTOR_M2_GROUP    0
-#define BOARD_MOTOR_M3_GROUP    1
+#define BOARD_MOTOR_M3_GROUP    0
 #define BOARD_MOTOR_M4_GROUP    1
 
 // ── Lidar (MS200, UART1) ──────────────────────────────────────────────────────
