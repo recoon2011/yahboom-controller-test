@@ -20,8 +20,8 @@
 // are mounted facing the opposite direction on the chassis.
 #define BOARD_MOTOR_M1_PWMA     5   // PCB label: M1B
 #define BOARD_MOTOR_M1_PWMB     4   // PCB label: M1A
-#define BOARD_MOTOR_M2_PWMA    16   // PCB label: M2B
-#define BOARD_MOTOR_M2_PWMB    15   // PCB label: M2A
+#define BOARD_MOTOR_M2_PWMA    15   // PCB label: M2B
+#define BOARD_MOTOR_M2_PWMB    16   // PCB label: M2A
 #define BOARD_MOTOR_M3_PWMA     9   // PCB label: M3A
 #define BOARD_MOTOR_M3_PWMB    10   // PCB label: M3B
 #define BOARD_MOTOR_M4_PWMA    13   // PCB label: M4A
